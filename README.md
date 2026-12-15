@@ -98,11 +98,11 @@ AI_Agent_Tool_Calling/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd AI_Agent_Tool_Calling
+git clone https://github.com/YazhiniV16/AI-Agent-with-Tool-Calling.git
+cd AI-Agent-with-Tool-Calling
 ```
 
-Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL.
+
 
 ### 2. Create a virtual environment
 
@@ -183,7 +183,7 @@ http://localhost:8501
 
 - Add more tools and integrations.
 - Implement persistent conversation storage.
-- Add automated unit testing.
+- Introduce more comprehensive automated testing.
 - Improve tool argument validation.
 - Deploy the application to a cloud platform.
 
